@@ -1,0 +1,14 @@
+import sys
+def count_palindromes(s:str)-> int:
+    n = len(s)
+    count = 0
+    for i in range(n):
+        for j in range (i + 2, n + 1):
+            substring = s [i:j]
+            if substring == substring[::-1]:
+                count +=1
+        return count
+for line in sys.stdin:
+    input_str = linr.strip()
+    if input_str:
+        print(count_palindromes(input_str))  
